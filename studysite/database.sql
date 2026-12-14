@@ -1,0 +1,4 @@
+CREATE DATABASE IF NOT EXISTS studydb CHARACTER SET utf8mb4;
+CREATE USER IF NOT EXISTS 'studyuser'@'localhost' IDENTIFIED BY 'Study@12345';
+GRANT ALL ON studydb.* TO 'studyuser'@'localhost';
+FLUSH PRIVILEGES;
